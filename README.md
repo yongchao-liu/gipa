@@ -1,6 +1,8 @@
+
+
 # GIPA: General Information Propagation Algorithm
 
-This repository is the [DGL](https://github.com/dmlc/dgl)-implemention of GIPA (General Information Propagation Algorithm). The following figure illustrates the process of GIPA:
+This repository is the [DGL](https://github.com/dmlc/dgl)-implementation of GIPA (General Information Propagation Algorithm). The following figure illustrates the process of GIPA:
 
 ![gipa_process](./figures/gipa_process.png)
 
@@ -32,4 +34,3 @@ numpy==1.19.2
 torch==1.7.1
 dgl_cu110==0.5.3
 ```
-
